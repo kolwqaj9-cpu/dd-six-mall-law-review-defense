@@ -47,3 +47,6 @@
 - DD-GLOBAL-ENFORCEMENTPEN-CRN-149 (904 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-CRN-149&gate=certificate&src=mall_law_review_defense
 
 - DD-GLOBAL-ENFORCEMENTPEN-PHARM-149 (333 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-PHARM-149&gate=certificate&src=mall_law_review_defense
+
+- DD-GLOBAL-TAXLIENJUDICIA-INC-149 (14170 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-INC-149&gate=certificate&src=mall_law_review_defense
+- DD-GLOBAL-TAXLIENJUDICIA-LTD-149 (2273 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-LTD-149&gate=certificate&src=mall_law_review_defense
