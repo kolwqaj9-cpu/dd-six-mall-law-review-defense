@@ -127,6 +127,10 @@
   [
    "DD-GLOBAL-TAXLIENJUDICIA-LLC-149",
    4
+  ],
+  [
+   "DD-GLOBAL-ENFORCEMENTPEN-CRN-149",
+   4
   ]
  ],
  "cabinets": [
@@ -16517,6 +16521,14 @@
     "DD-GLOBAL-ENFORCEMENTPEN-LLC-149",
     "DD-GLOBAL-ENFORCEMENTPEN-INC-149",
     "DD-GLOBAL-TAXLIENJUDICIA-LLC-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T16:14:20Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-GLOBAL-ENFORCEMENTPEN-CRN-149",
+   "skus_added": [
+    "DD-GLOBAL-ENFORCEMENTPEN-CRN-149"
    ]
   }
  ]
