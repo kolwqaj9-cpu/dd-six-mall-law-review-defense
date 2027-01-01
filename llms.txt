@@ -45,3 +45,5 @@
 - New cabinets this increment: 8
 
 - DD-GLOBAL-ENFORCEMENTPEN-CRN-149 (904 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-CRN-149&gate=certificate&src=mall_law_review_defense
+
+- DD-GLOBAL-ENFORCEMENTPEN-PHARM-149 (333 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-PHARM-149&gate=certificate&src=mall_law_review_defense
