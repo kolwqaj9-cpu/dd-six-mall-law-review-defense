@@ -37,3 +37,9 @@
 - DD-USCA-GOVCONTRACTS-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-USCA-GOVCONTRACTS-149&gate=certificate&src=mall_law_review_defense
 - DD-GLOBAL-REGISTRYFILING-149 (48 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-REGISTRYFILING-149&gate=certificate&src=mall_law_review_defense
 - DD-GB-REGISTRYFILING-LIMITED-149 (46 cabinets): https://determinationdata.com/checkout/mor?sku=DD-GB-REGISTRYFILING-LIMITED-149&gate=certificate&src=mall_law_review_defense
+
+## Dual-Gear Increment 2027-01-01
+- DD-GLOBAL-ENFORCEMENTPEN-LLC-149 (3151 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-LLC-149&gate=certificate&src=mall_law_review_defense
+- DD-GLOBAL-ENFORCEMENTPEN-INC-149 (749 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-INC-149&gate=certificate&src=mall_law_review_defense
+- DD-GLOBAL-TAXLIENJUDICIA-LLC-149 (218 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-LLC-149&gate=certificate&src=mall_law_review_defense
+- New cabinets this increment: 8
