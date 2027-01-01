@@ -131,6 +131,10 @@
   [
    "DD-GLOBAL-ENFORCEMENTPEN-CRN-149",
    4
+  ],
+  [
+   "DD-GLOBAL-ENFORCEMENTPEN-PHARM-149",
+   4
   ]
  ],
  "cabinets": [
@@ -16529,6 +16533,14 @@
    "skus_key": "DD-GLOBAL-ENFORCEMENTPEN-CRN-149",
    "skus_added": [
     "DD-GLOBAL-ENFORCEMENTPEN-CRN-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T16:19:26Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-GLOBAL-ENFORCEMENTPEN-PHARM-149",
+   "skus_added": [
+    "DD-GLOBAL-ENFORCEMENTPEN-PHARM-149"
    ]
   }
  ]
