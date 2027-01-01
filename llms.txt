@@ -56,3 +56,5 @@
 - DD-CA-CONSTRUCTIONOS-INV-149 (723 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-CA-CONSTRUCTIONOS-INV-149&gate=certificate&src=mall_law_review_defense
 
 - DD-USPA-ENFORCEMENTPEN-INV-149 (4608 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USPA-ENFORCEMENTPEN-INV-149&gate=certificate&src=mall_law_review_defense
+
+- DD-USFL-TAXLIENJUDICIA-149 (12978 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFL-TAXLIENJUDICIA-149&gate=certificate&src=mall_law_review_defense
