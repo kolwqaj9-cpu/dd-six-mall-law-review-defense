@@ -171,6 +171,14 @@
   [
    "DD-USOR-TAXLIENJUDICIA-149",
    4
+  ],
+  [
+   "DD-USUT-ENFORCEMENTPEN-149",
+   4
+  ],
+  [
+   "DD-USVA-ENFORCEMENTPEN-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -16635,6 +16643,15 @@
    "skus_added": [
     "DD-USMO-ENFORCEMENTPEN-149",
     "DD-USOR-TAXLIENJUDICIA-149"
+   ]
+  },
+  {
+   "utc": "2027-01-01T18:18:57Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USUT-ENFORCEMENTPEN-149,DD-USVA-ENFORCEMENTPEN-INV-149",
+   "skus_added": [
+    "DD-USUT-ENFORCEMENTPEN-149",
+    "DD-USVA-ENFORCEMENTPEN-INV-149"
    ]
   }
  ]
