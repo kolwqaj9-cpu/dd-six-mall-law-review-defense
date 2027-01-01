@@ -52,3 +52,5 @@
 - DD-GLOBAL-TAXLIENJUDICIA-LTD-149 (2273 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-LTD-149&gate=certificate&src=mall_law_review_defense
 
 - DD-CA-TAXLIENJUDICIA-E2P-149 (444 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-CA-TAXLIENJUDICIA-E2P-149&gate=certificate&src=mall_law_review_defense
+
+- DD-CA-CONSTRUCTIONOS-INV-149 (723 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-CA-CONSTRUCTIONOS-INV-149&gate=certificate&src=mall_law_review_defense
