@@ -66,3 +66,5 @@
 
 - DD-USUT-ENFORCEMENTPEN-149 (1214 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USUT-ENFORCEMENTPEN-149&gate=certificate&src=mall_law_review_defense
 - DD-USVA-ENFORCEMENTPEN-INV-149 (1273 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USVA-ENFORCEMENTPEN-INV-149&gate=certificate&src=mall_law_review_defense
+
+- DD-USVA-TAXLIENJUDICIA-149 (1229 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USVA-TAXLIENJUDICIA-149&gate=certificate&src=mall_law_review_defense
