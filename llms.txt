@@ -43,3 +43,5 @@
 - DD-GLOBAL-ENFORCEMENTPEN-INC-149 (749 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-INC-149&gate=certificate&src=mall_law_review_defense
 - DD-GLOBAL-TAXLIENJUDICIA-LLC-149 (218 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-TAXLIENJUDICIA-LLC-149&gate=certificate&src=mall_law_review_defense
 - New cabinets this increment: 8
+
+- DD-GLOBAL-ENFORCEMENTPEN-CRN-149 (904 entities, op ORGANIZATIONAL_STATUTORY_INDEX_ENTRY): https://determinationdata.com/checkout/mor?sku=DD-GLOBAL-ENFORCEMENTPEN-CRN-149&gate=certificate&src=mall_law_review_defense
