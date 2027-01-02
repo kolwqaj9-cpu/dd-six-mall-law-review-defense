@@ -215,6 +215,10 @@
   [
    "DD-USFL-TAXLIENJUDICIA-INV-149",
    4
+  ],
+  [
+   "DD-USMD-ENFORCEMENTPEN-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -16753,6 +16757,14 @@
    "skus_key": "DD-USFL-TAXLIENJUDICIA-INV-149",
    "skus_added": [
     "DD-USFL-TAXLIENJUDICIA-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T01:14:09Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USMD-ENFORCEMENTPEN-INV-149",
+   "skus_added": [
+    "DD-USMD-ENFORCEMENTPEN-INV-149"
    ]
   }
  ]
