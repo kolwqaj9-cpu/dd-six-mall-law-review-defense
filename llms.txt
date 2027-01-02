@@ -75,3 +75,5 @@
 
 - DD-USFED-TAXLIENJUDICIA-E2P-149 (15448 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USFED-TAXLIENJUDICIA-E2P-149&gate=certificate&src=mall_law_review_defense
 - DD-USMD-TAXLIENJUDICIA-INV-149 (837 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USMD-TAXLIENJUDICIA-INV-149&gate=certificate&src=mall_law_review_defense
+
+- DD-USIL-ENFORCEMENTPEN-INV-149 (780 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USIL-ENFORCEMENTPEN-INV-149&gate=certificate&src=mall_law_review_defense
