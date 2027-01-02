@@ -97,3 +97,5 @@
 
 - DD-USNY-ENFORCEMENTPEN-E2P-149 (1429 entities, op E_MINUS_P_NEGATIVE_SPACE): https://determinationdata.com/checkout/mor?sku=DD-USNY-ENFORCEMENTPEN-E2P-149&gate=certificate&src=dg2_law_review_defense_E2P&cid=6D%7CUS_NY%7Cenforcement_penalties%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Claw_review_defense%7CD7%3DLITI
 - DD-USFED-TAXLIENJUDICIA-INV-149 (1336 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-TAXLIENJUDICIA-INV-149&gate=certificate&src=dg2_law_review_defense_INV&cid=6D%7CUS_FED%7Ctax_lien_judicial%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Claw_review_defense%7CD7%3DLITI
+
+- DD-USFED-CONSTRUCTIONOS-INV-149 (1168 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USFED-CONSTRUCTIONOS-INV-149&gate=certificate&src=dg2_law_review_defense_INV&cid=6D%7CUS_FED%7Cconstruction_osha_lien%7Cformal_z3_highs%7CDataverse_DDI%7Cclo_legal%7Claw_review_defense%7CD7%3DLITI
