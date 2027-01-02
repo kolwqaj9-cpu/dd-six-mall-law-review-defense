@@ -207,6 +207,10 @@
   [
    "DD-USIL-CONSTRUCTIONOS-INV-149",
    4
+  ],
+  [
+   "DD-USAR-ENFORCEMENTPEN-INV-149",
+   4
   ]
  ],
  "cabinets": [
@@ -16729,6 +16733,14 @@
    "skus_key": "DD-USIL-CONSTRUCTIONOS-INV-149",
    "skus_added": [
     "DD-USIL-CONSTRUCTIONOS-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T01:03:10Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-USAR-ENFORCEMENTPEN-INV-149",
+   "skus_added": [
+    "DD-USAR-ENFORCEMENTPEN-INV-149"
    ]
   }
  ]
