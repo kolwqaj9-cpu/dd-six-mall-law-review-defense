@@ -2,7 +2,7 @@
  "circle": "law_review_defense",
  "name": "Law Review & Defense Economics Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 1533,
+ "cabinets_total": 1541,
  "skus": [
   [
    "DD-USFED-ENFORCEMENTPEN-EPAFRS-149",
@@ -238,6 +238,14 @@
   ],
   [
    "DD-USFED-ENFORCEMENTPEN-INV-149",
+   4
+  ],
+  [
+   "DD-USNY-ENFORCEMENTPEN-E2P-149",
+   4
+  ],
+  [
+   "DD-USFED-TAXLIENJUDICIA-INV-149",
    4
   ]
  ],
@@ -16818,6 +16826,15 @@
    "skus_key": "DD-USFED-ENFORCEMENTPEN-INV-149",
    "skus_added": [
     "DD-USFED-ENFORCEMENTPEN-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:22:54Z",
+   "cabinets_added": 8,
+   "skus_key": "DD-USFED-TAXLIENJUDICIA-INV-149,DD-USNY-ENFORCEMENTPEN-E2P-149",
+   "skus_added": [
+    "DD-USNY-ENFORCEMENTPEN-E2P-149",
+    "DD-USFED-TAXLIENJUDICIA-INV-149"
    ]
   }
  ]
