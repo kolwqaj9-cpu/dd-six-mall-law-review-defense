@@ -2,7 +2,7 @@
  "circle": "law_review_defense",
  "name": "Law Review & Defense Economics Mall",
  "built_utc": "2027-01-01T11:35:19Z",
- "cabinets_total": 1545,
+ "cabinets_total": 1549,
  "skus": [
   [
    "DD-USFED-ENFORCEMENTPEN-EPAFRS-149",
@@ -250,6 +250,10 @@
   ],
   [
    "DD-USFED-CONSTRUCTIONOS-INV-149",
+   4
+  ],
+  [
+   "DD-FR-ENFORCEMENTPEN-E2P-149",
    4
   ]
  ],
@@ -16847,6 +16851,14 @@
    "skus_key": "DD-USFED-CONSTRUCTIONOS-INV-149",
    "skus_added": [
     "DD-USFED-CONSTRUCTIONOS-INV-149"
+   ]
+  },
+  {
+   "utc": "2027-01-02T05:52:35Z",
+   "cabinets_added": 4,
+   "skus_key": "DD-FR-ENFORCEMENTPEN-E2P-149",
+   "skus_added": [
+    "DD-FR-ENFORCEMENTPEN-E2P-149"
    ]
   }
  ]
