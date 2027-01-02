@@ -79,3 +79,5 @@
 - DD-USIL-ENFORCEMENTPEN-INV-149 (780 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USIL-ENFORCEMENTPEN-INV-149&gate=certificate&src=mall_law_review_defense
 
 - DD-USIL-CONSTRUCTIONOS-INV-149 (746 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USIL-CONSTRUCTIONOS-INV-149&gate=certificate&src=mall_law_review_defense
+
+- DD-USAR-ENFORCEMENTPEN-INV-149 (718 entities, op TEMPORAL_INVERSION): https://determinationdata.com/checkout/mor?sku=DD-USAR-ENFORCEMENTPEN-INV-149&gate=certificate&src=mall_law_review_defense
